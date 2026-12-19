@@ -27,11 +27,12 @@ const game = {
   supportEmail: "support@haynoway.com",
   pressEmail: "support@haynoway.com",
 
-  // Launch switches. At launch: set released to true, fill in appStoreId and
-  // appStoreUrl, add Apple's badge to public/stable-stakes/assets/, and set releaseDate.
+  // Launch switches. At launch: set released to true, add Apple's badge to
+  // public/stable-stakes/assets/, and set releaseDate. The App Store fields are
+  // filled in already but stay hidden while released is false.
   released: false,
-  appStoreId: null,
-  appStoreUrl: null,
+  appStoreId: "6849640323",
+  appStoreUrl: "https://apps.apple.com/app/id6849640323",
   releaseDate: null,
 
   title: "Stable Stakes, a horse racing stable manager for iPhone | Haynoway",
