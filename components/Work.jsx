@@ -4,6 +4,15 @@ import Reveal from "./Reveal";
 
 const projectData = [
   {
+    category: 'game',
+    name: 'Stable Stakes',
+    description: 'A horse racing stable manager for iPhone in chunky pixel art. Buy, breed and train racehorses and race at 30 real racecourses. Coming soon.',
+    href: '/stable-stakes/',
+    linkLabel: 'game site',
+    icon: ExternalLink,
+    internal: true,
+  },
+  {
     category: 'swift',
     name: 'Hilton Meals App',
     description: 'An iOS app for a school to view their meals for the current day. Reached 5th on SA App Store in Food & Beverage category. Built with Swift and Firebase',
@@ -87,8 +96,7 @@ const Work = () => {
                 <p className="mb-3.5 text-sm leading-relaxed text-[color:var(--ds-text-muted)]">{project.description}</p>
                 <a
                   href={project.href}
-                  target="_blank"
-                  rel="noreferrer"
+                  {...(project.internal ? {} : { target: "_blank", rel: "noreferrer" })}
                   className="font-ds-mono inline-flex items-center gap-1.5 text-xs text-[color:var(--ds-accent-300)] no-underline"
                 >
                   <Icon size={14} /> {project.linkLabel}
