@@ -1,12 +1,16 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "haynoway",
-  "main": ".open-next/worker.js",
+  // custom-worker.js wraps .open-next/worker.js to add byte-range support for videos.
+  "main": "custom-worker.js",
   "compatibility_date": "2026-11-04",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
     "directory": ".open-next/assets",
-    "binding": "ASSETS"
+    "binding": "ASSETS",
+    // Required by OpenNext when run_worker_first is set; public/ has no HTML files.
+    "html_handling": "none",
+    "run_worker_first": ["/*.mp4"]
   },
   "observability": { "enabled": true },
   "previews": {}

@@ -10,6 +10,8 @@ const dsMono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500", "600"
 export const metadata = {
   title: "Rob Haynes - Data Engineer & Developer",
   description: "Data Engineer from South Africa based in Manchester working for Jaguar Land Rover (JLR). Full-stack and app developer.",
+  // Set here rather than with app/favicon.ico so sections (e.g. /stable-stakes/) can use their own icon.
+  icons: { icon: "/favicon.ico" },
 };
 
 export default function RootLayout({ children }) {
